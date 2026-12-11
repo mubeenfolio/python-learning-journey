@@ -28,29 +28,14 @@ The objective is to establish a strong programming foundation and gradually prog
 | Lesson | Topic | Status |
 |---|---|---|
 | 01 | Arithmetic and Variables | Completed |
-| 02 | Functions | Upcoming |
+| 02 | Functions | Completed |
 | 03 | Data Types | Upcoming |
 | 04 | Conditions and Conditional Statements | Upcoming |
 | 05 | Intro to Lists | Upcoming |
 
+**Course Progress: 2/5 Lessons — 40%**
+
 ## Day 01 — Arithmetic and Variables
-
-### Source Code
-
-- [Lesson 01 — Python Practice](01_arithmetic_and_variables.py)
-- [Student Performance Calculator v1.0](practical_projects/student_performance_calculator.py)
-
-### How to Run
-
-Run the practice file:
-
-    python 01_arithmetic_and_variables.py
-
-Run the practical project:
-
-    python practical_projects/student_performance_calculator.py
-
-No external Python libraries are required.
 
 ### Concepts Practiced
 
@@ -64,7 +49,7 @@ No external Python libraries are required.
 
 ### Practical Application
 
-**Student Performance Calculator**
+**Student Performance Calculator v1.0**
 
 A beginner-level Python program that uses sample assessment scores to calculate:
 
@@ -74,6 +59,78 @@ A beginner-level Python program that uses sample assessment scores to calculate:
 - Average assessment score
 
 This exercise represents an initial exploration of programming applications in educational performance analysis.
+
+### Source Code
+
+- [Lesson 01 — Python Practice](01_arithmetic_and_variables.py)
+- [Student Performance Calculator v1.0](practical_projects/student_performance_calculator.py)
+
+### How to Run
+
+    python 01_arithmetic_and_variables.py
+
+    python practical_projects/student_performance_calculator.py
+
+## Day 02 — Functions
+
+### Concepts Practiced
+
+- Defining and calling functions
+- Function headers and bodies
+- Parameters and arguments
+- Return statements
+- Function naming conventions
+- Local and global variable scope
+- Functions with multiple arguments
+- Functions without arguments
+- Code reusability and modular programming
+
+### Kaggle Coursework
+
+Practiced function-based problem-solving through:
+
+- Expected house price calculations
+- Comparison of property costs
+- Painting project cost estimation
+- Whole-unit calculations using math.ceil()
+
+### Practical Application
+
+**Student Performance Calculator v2.0**
+
+An enhanced version of the original calculator, incorporating reusable functions and performance report generation for multiple students using fictional assessment data.
+
+### Project Evolution
+
+| Feature | Version 1.0 | Version 2.0 |
+|---|---|---|
+| Approach | Direct calculations | Reusable functions |
+| Student reports | Single student | Multiple students |
+| Code structure | Procedural | Modular |
+| Report generation | Fixed | Reusable |
+
+### Sample Test Results
+
+| Student | Obtained Marks | Maximum Marks | Percentage | Average |
+|---|---:|---:|---:|---:|
+| Student A | 80 | 90 | 88.89% | 26.67 |
+| Student B | 72 | 90 | 80.00% | 24.00 |
+| Student C | 87 | 90 | 96.67% | 29.00 |
+
+All assessment data used in this project is fictional.
+
+### Source Code
+
+- [Lesson 02 — Functions](02_functions.py)
+- [Student Performance Calculator v2.0](practical_projects/student_performance_calculator_v2.py)
+
+### How to Run
+
+    python 02_functions.py
+
+    python practical_projects/student_performance_calculator_v2.py
+
+No external Python libraries are required for these practice files or projects.
 
 ## Development Environment
 
@@ -103,6 +160,7 @@ This is an independent learning portfolio and is not an official Kaggle reposito
 - [Kaggle](https://www.kaggle.com/mubeenfolio)
 - [LinkedIn](https://www.linkedin.com/in/muhammad-mubeen-277231450)
 - [Instagram](https://www.instagram.com/mubeenfolio?evlk=MThsb2tveHl0aHpqZw==)
+- [X (Twitter)](https://x.com/mubeenfolio)
 - [YouTube](https://www.youtube.com/channel/UC98oC5HGtex0J253Qdm1BoA)
 
 ## License
