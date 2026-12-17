@@ -1,4 +1,3 @@
-
 # Python Learning Journey
 
 ### MUBEENFOLIO | Technical Development
@@ -9,6 +8,7 @@
 ![Kaggle](https://img.shields.io/badge/Kaggle-Learning-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-Development-007ACC?style=for-the-badge)
 ![Git](https://img.shields.io/badge/Git-Version_Control-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Progress](https://img.shields.io/badge/Course_Progress-60%25-2EA44F?style=for-the-badge)
 
 ## Overview
 
@@ -29,11 +29,11 @@ The objective is to establish a strong programming foundation and gradually prog
 |---|---|---|
 | 01 | Arithmetic and Variables | Completed |
 | 02 | Functions | Completed |
-| 03 | Data Types | Upcoming |
+| 03 | Data Types | Completed |
 | 04 | Conditions and Conditional Statements | Upcoming |
 | 05 | Intro to Lists | Upcoming |
 
-**Course Progress: 2/5 Lessons — 40%**
+**Course Progress: 3/5 Lessons — 60%**
 
 ## Day 01 — Arithmetic and Variables
 
@@ -67,9 +67,10 @@ This exercise represents an initial exploration of programming applications in e
 
 ### How to Run
 
-    python 01_arithmetic_and_variables.py
-
-    python practical_projects/student_performance_calculator.py
+```bash
+python 01_arithmetic_and_variables.py
+python practical_projects/student_performance_calculator.py
+```
 
 ## Day 02 — Functions
 
@@ -100,15 +101,6 @@ Practiced function-based problem-solving through:
 
 An enhanced version of the original calculator, incorporating reusable functions and performance report generation for multiple students using fictional assessment data.
 
-### Project Evolution
-
-| Feature | Version 1.0 | Version 2.0 |
-|---|---|---|
-| Approach | Direct calculations | Reusable functions |
-| Student reports | Single student | Multiple students |
-| Code structure | Procedural | Modular |
-| Report generation | Fixed | Reusable |
-
 ### Sample Test Results
 
 | Student | Obtained Marks | Maximum Marks | Percentage | Average |
@@ -126,11 +118,107 @@ All assessment data used in this project is fictional.
 
 ### How to Run
 
-    python 02_functions.py
+```bash
+python 02_functions.py
+python practical_projects/student_performance_calculator_v2.py
+```
 
-    python practical_projects/student_performance_calculator_v2.py
+## Day 03 — Data Types
+
+**Date:** December 17, 2026
+
+### Concepts Practiced
+
+- Integers, floats, booleans and strings
+- Data type identification using type()
+- Type conversion using int(), float() and str()
+- Decimal rounding using round()
+- String length using len()
+- String concatenation and repetition
+- Boolean expressions and arithmetic
+- Integration of data types with reusable functions
+
+### Kaggle Coursework
+
+Completed practical exercises involving:
+
+- Conversion of positive and negative floats into integers
+- Boolean multiplication
+- Boolean addition
+- House price estimation using numerical and Boolean inputs
+- Custom engraving cost calculation using strings and Boolean arithmetic
+
+### Practical Application
+
+**Student Performance Calculator v3.0**
+
+An upgraded educational programming application combining arithmetic operations, reusable functions and Python data types.
+
+New features include:
+
+- Conversion of string-based marks into integers
+- Rounded percentages and average assessment scores
+- Boolean assessment results
+- Passed and failed assessment counts
+- Formatted individual student reports
+- Reusable performance calculation functions
+
+### Sample Test Results
+
+| Student | Obtained Marks | Maximum Marks | Percentage | Average | Passed | Failed |
+|---|---:|---:|---:|---:|---:|---:|
+| Student A | 80 | 90 | 88.89% | 26.67 | 3 | 0 |
+| Student B | 49 | 90 | 54.44% | 16.33 | 2 | 1 |
+| Student C | 87 | 90 | 96.67% | 29.00 | 3 | 0 |
+
+All student records are fictional and used for demonstration.
+
+The program uses a demonstration passing threshold of 12 out of 30 marks per assessment.
+
+### Source Code
+
+- [Lesson 03 — Data Types](03_data_types.py)
+- [Student Performance Calculator v3.0](practical_projects/student_performance_calculator_v3.py)
+
+### How to Run
+
+```bash
+python 03_data_types.py
+python practical_projects/student_performance_calculator_v3.py
+```
 
 No external Python libraries are required for these practice files or projects.
+
+## Student Performance Calculator — Project Evolution
+
+| Feature | Version 1.0 | Version 2.0 | Version 3.0 |
+|---|---|---|---|
+| Arithmetic calculations | Yes | Yes | Yes |
+| Reusable functions | No | Yes | Yes |
+| Multiple student reports | No | Yes | Yes |
+| Type conversion | No | No | Yes |
+| Boolean assessment results | No | No | Yes |
+| Passed and failed counts | No | No | Yes |
+| Formatted reports | Basic | Reusable | Enhanced |
+
+Each version demonstrates the practical implementation of concepts acquired during the Python learning journey.
+
+## Connection to EduMetrics
+
+**EduMetrics — Student Performance Analytics**
+
+The Student Performance Calculator series represents an early-stage exploration of programming applications in educational data analytics.
+
+The long-term objective is to develop capabilities in:
+
+- Academic performance analysis
+- Assessment tracking
+- Student participation analysis
+- Performance visualization
+- Identification of academic weaknesses
+- Data-driven educational decision-making
+
+**Status:** Foundational learning and prototype development.
 
 ## Development Environment
 
@@ -142,6 +230,8 @@ No external Python libraries are required for these practice files or projects.
 
 ## Future Development
 
+- Conditions and conditional statements
+- Python lists
 - Python programming
 - Data manipulation with Pandas
 - Data visualization
